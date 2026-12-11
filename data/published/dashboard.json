@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_records": 646084,
+    "total_records": 646264,
     "states_with_records": 27,
     "checks_run": 8,
     "checks_with_findings": 2,
@@ -14,7 +14,7 @@
       "dimensao": "completude",
       "severidade": "alerta",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     },
@@ -24,7 +24,7 @@
       "dimensao": "unicidade",
       "severidade": "alerta",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     },
@@ -34,7 +34,7 @@
       "dimensao": "validade",
       "severidade": "alerta",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     },
@@ -44,7 +44,7 @@
       "dimensao": "validade",
       "severidade": "alerta",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     },
@@ -54,9 +54,9 @@
       "dimensao": "completude",
       "severidade": "observação",
       "situacao": "observação",
-      "quantidade_avaliada": 646084,
-      "quantidade_falhas": 59090,
-      "proporcao_falhas": 0.091459
+      "quantidade_avaliada": 646264,
+      "quantidade_falhas": 59089,
+      "proporcao_falhas": 0.091432
     },
     {
       "id_controle": "coordinates_out_of_range",
@@ -64,7 +64,7 @@
       "dimensao": "validade",
       "severidade": "alerta",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     },
@@ -74,9 +74,9 @@
       "dimensao": "completude",
       "severidade": "alerta",
       "situacao": "alerta",
-      "quantidade_avaliada": 646084,
-      "quantidade_falhas": 41,
-      "proporcao_falhas": 6.3e-05
+      "quantidade_avaliada": 646264,
+      "quantidade_falhas": 44,
+      "proporcao_falhas": 6.8e-05
     },
     {
       "id_controle": "management_missing",
@@ -84,7 +84,7 @@
       "dimensao": "completude",
       "severidade": "observação",
       "situacao": "aprovado",
-      "quantidade_avaliada": 646084,
+      "quantidade_avaliada": 646264,
       "quantidade_falhas": 0,
       "proporcao_falhas": 0.0
     }
@@ -93,18 +93,18 @@
     {
       "co_uf": "35",
       "nome_uf": "São Paulo",
-      "quantidade_estabelecimentos": 155926,
+      "quantidade_estabelecimentos": 155975,
       "quantidade_ocorrencias": 18496,
       "populacao_estimada": 46179008,
-      "estabelecimentos_por_100_mil_habitantes": 337.66
+      "estabelecimentos_por_100_mil_habitantes": 337.76
     },
     {
       "co_uf": "31",
       "nome_uf": "Minas Gerais",
-      "quantidade_estabelecimentos": 79895,
+      "quantidade_estabelecimentos": 79901,
       "quantidade_ocorrencias": 5095,
       "populacao_estimada": 21460311,
-      "estabelecimentos_por_100_mil_habitantes": 372.29
+      "estabelecimentos_por_100_mil_habitantes": 372.32
     },
     {
       "co_uf": "33",
@@ -117,34 +117,34 @@
     {
       "co_uf": "43",
       "nome_uf": "Rio Grande do Sul",
-      "quantidade_estabelecimentos": 51592,
+      "quantidade_estabelecimentos": 51614,
       "quantidade_ocorrencias": 2587,
       "populacao_estimada": 11233317,
-      "estabelecimentos_por_100_mil_habitantes": 459.28
+      "estabelecimentos_por_100_mil_habitantes": 459.47
     },
     {
       "co_uf": "41",
       "nome_uf": "Paraná",
-      "quantidade_estabelecimentos": 44420,
-      "quantidade_ocorrencias": 3060,
+      "quantidade_estabelecimentos": 44435,
+      "quantidade_ocorrencias": 3063,
       "populacao_estimada": 11952456,
-      "estabelecimentos_por_100_mil_habitantes": 371.64
+      "estabelecimentos_por_100_mil_habitantes": 371.76
     },
     {
       "co_uf": "42",
       "nome_uf": "Santa Catarina",
-      "quantidade_estabelecimentos": 36824,
+      "quantidade_estabelecimentos": 36833,
       "quantidade_ocorrencias": 2062,
       "populacao_estimada": 8312759,
-      "estabelecimentos_por_100_mil_habitantes": 442.98
+      "estabelecimentos_por_100_mil_habitantes": 443.09
     },
     {
       "co_uf": "29",
       "nome_uf": "Bahia",
-      "quantidade_estabelecimentos": 30411,
+      "quantidade_estabelecimentos": 30412,
       "quantidade_ocorrencias": 2581,
       "populacao_estimada": 14889472,
-      "estabelecimentos_por_100_mil_habitantes": 204.24
+      "estabelecimentos_por_100_mil_habitantes": 204.25
     },
     {
       "co_uf": "23",
@@ -157,42 +157,42 @@
     {
       "co_uf": "52",
       "nome_uf": "Goiás",
-      "quantidade_estabelecimentos": 18924,
+      "quantidade_estabelecimentos": 18932,
       "quantidade_ocorrencias": 716,
       "populacao_estimada": 7495033,
-      "estabelecimentos_por_100_mil_habitantes": 252.49
+      "estabelecimentos_por_100_mil_habitantes": 252.59
     },
     {
       "co_uf": "26",
       "nome_uf": "Pernambuco",
-      "quantidade_estabelecimentos": 18466,
-      "quantidade_ocorrencias": 2230,
+      "quantidade_estabelecimentos": 18470,
+      "quantidade_ocorrencias": 2229,
       "populacao_estimada": 9583176,
-      "estabelecimentos_por_100_mil_habitantes": 192.69
+      "estabelecimentos_por_100_mil_habitantes": 192.73
     },
     {
       "co_uf": "51",
       "nome_uf": "Mato Grosso",
-      "quantidade_estabelecimentos": 14205,
+      "quantidade_estabelecimentos": 14216,
       "quantidade_ocorrencias": 675,
       "populacao_estimada": 3950330,
-      "estabelecimentos_por_100_mil_habitantes": 359.59
+      "estabelecimentos_por_100_mil_habitantes": 359.87
     },
     {
       "co_uf": "32",
       "nome_uf": "Espírito Santo",
-      "quantidade_estabelecimentos": 13431,
+      "quantidade_estabelecimentos": 13435,
       "quantidade_ocorrencias": 1508,
       "populacao_estimada": 4150692,
-      "estabelecimentos_por_100_mil_habitantes": 323.58
+      "estabelecimentos_por_100_mil_habitantes": 323.68
     },
     {
       "co_uf": "15",
       "nome_uf": "Pará",
-      "quantidade_estabelecimentos": 12917,
+      "quantidade_estabelecimentos": 12929,
       "quantidade_ocorrencias": 1570,
       "populacao_estimada": 8756324,
-      "estabelecimentos_por_100_mil_habitantes": 147.52
+      "estabelecimentos_por_100_mil_habitantes": 147.65
     },
     {
       "co_uf": "53",
@@ -205,42 +205,42 @@
     {
       "co_uf": "25",
       "nome_uf": "Paraíba",
-      "quantidade_estabelecimentos": 10870,
+      "quantidade_estabelecimentos": 10873,
       "quantidade_ocorrencias": 632,
       "populacao_estimada": 4182828,
-      "estabelecimentos_por_100_mil_habitantes": 259.87
+      "estabelecimentos_por_100_mil_habitantes": 259.94
     },
     {
       "co_uf": "50",
       "nome_uf": "Mato Grosso do Sul",
-      "quantidade_estabelecimentos": 9728,
+      "quantidade_estabelecimentos": 9738,
       "quantidade_ocorrencias": 575,
       "populacao_estimada": 2946317,
-      "estabelecimentos_por_100_mil_habitantes": 330.17
+      "estabelecimentos_por_100_mil_habitantes": 330.51
     },
     {
       "co_uf": "21",
       "nome_uf": "Maranhão",
-      "quantidade_estabelecimentos": 9617,
+      "quantidade_estabelecimentos": 9619,
       "quantidade_ocorrencias": 515,
       "populacao_estimada": 7024557,
-      "estabelecimentos_por_100_mil_habitantes": 136.91
+      "estabelecimentos_por_100_mil_habitantes": 136.93
     },
     {
       "co_uf": "24",
       "nome_uf": "Rio Grande do Norte",
-      "quantidade_estabelecimentos": 7965,
+      "quantidade_estabelecimentos": 7966,
       "quantidade_ocorrencias": 511,
       "populacao_estimada": 3463737,
-      "estabelecimentos_por_100_mil_habitantes": 229.95
+      "estabelecimentos_por_100_mil_habitantes": 229.98
     },
     {
       "co_uf": "11",
       "nome_uf": "Rondônia",
-      "quantidade_estabelecimentos": 7526,
+      "quantidade_estabelecimentos": 7530,
       "quantidade_ocorrencias": 550,
       "populacao_estimada": 1757338,
-      "estabelecimentos_por_100_mil_habitantes": 428.26
+      "estabelecimentos_por_100_mil_habitantes": 428.49
     },
     {
       "co_uf": "22",
@@ -253,34 +253,34 @@
     {
       "co_uf": "28",
       "nome_uf": "Sergipe",
-      "quantidade_estabelecimentos": 6188,
+      "quantidade_estabelecimentos": 6189,
       "quantidade_ocorrencias": 290,
       "populacao_estimada": 2307255,
-      "estabelecimentos_por_100_mil_habitantes": 268.2
+      "estabelecimentos_por_100_mil_habitantes": 268.24
     },
     {
       "co_uf": "27",
       "nome_uf": "Alagoas",
-      "quantidade_estabelecimentos": 5631,
+      "quantidade_estabelecimentos": 5632,
       "quantidade_ocorrencias": 390,
       "populacao_estimada": 3221128,
-      "estabelecimentos_por_100_mil_habitantes": 174.81
+      "estabelecimentos_por_100_mil_habitantes": 174.85
     },
     {
       "co_uf": "13",
       "nome_uf": "Amazonas",
-      "quantidade_estabelecimentos": 4625,
+      "quantidade_estabelecimentos": 4641,
       "quantidade_ocorrencias": 436,
       "populacao_estimada": 4360926,
-      "estabelecimentos_por_100_mil_habitantes": 106.06
+      "estabelecimentos_por_100_mil_habitantes": 106.42
     },
     {
       "co_uf": "17",
       "nome_uf": "Tocantins",
-      "quantidade_estabelecimentos": 3698,
+      "quantidade_estabelecimentos": 3699,
       "quantidade_ocorrencias": 98,
       "populacao_estimada": 1595994,
-      "estabelecimentos_por_100_mil_habitantes": 231.71
+      "estabelecimentos_por_100_mil_habitantes": 231.77
     },
     {
       "co_uf": "12",
@@ -311,12 +311,12 @@
     {
       "tp_unidade": "22",
       "descricao": "Tipo 22",
-      "quantidade_estabelecimentos": 313550
+      "quantidade_estabelecimentos": 313639
     },
     {
       "tp_unidade": "36",
       "descricao": "Tipo 36",
-      "quantidade_estabelecimentos": 118684
+      "quantidade_estabelecimentos": 118730
     },
     {
       "tp_unidade": "2",
@@ -326,17 +326,17 @@
     {
       "tp_unidade": "39",
       "descricao": "Tipo 39",
-      "quantidade_estabelecimentos": 43296
+      "quantidade_estabelecimentos": 43308
     },
     {
       "tp_unidade": "43",
       "descricao": "Tipo 43",
-      "quantidade_estabelecimentos": 33588
+      "quantidade_estabelecimentos": 33602
     },
     {
       "tp_unidade": "4",
       "descricao": "Tipo 4",
-      "quantidade_estabelecimentos": 16273
+      "quantidade_estabelecimentos": 16276
     },
     {
       "tp_unidade": "1",
@@ -346,7 +346,7 @@
     {
       "tp_unidade": "42",
       "descricao": "Tipo 42",
-      "quantidade_estabelecimentos": 7261
+      "quantidade_estabelecimentos": 7265
     },
     {
       "tp_unidade": "5",
@@ -356,7 +356,7 @@
     {
       "tp_unidade": "68",
       "descricao": "Tipo 68",
-      "quantidade_estabelecimentos": 6698
+      "quantidade_estabelecimentos": 6697
     },
     {
       "tp_unidade": "50",
@@ -376,17 +376,17 @@
     {
       "tp_unidade": "40",
       "descricao": "Tipo 40",
-      "quantidade_estabelecimentos": 3878
+      "quantidade_estabelecimentos": 3880
     },
     {
       "tp_unidade": "77",
       "descricao": "Tipo 77",
-      "quantidade_estabelecimentos": 2762
+      "quantidade_estabelecimentos": 2763
     },
     {
       "tp_unidade": "84",
       "descricao": "Tipo 84",
-      "quantidade_estabelecimentos": 2608
+      "quantidade_estabelecimentos": 2610
     },
     {
       "tp_unidade": "73",
@@ -396,7 +396,7 @@
     {
       "tp_unidade": "60",
       "descricao": "Tipo 60",
-      "quantidade_estabelecimentos": 2049
+      "quantidade_estabelecimentos": 2051
     },
     {
       "tp_unidade": "81",
@@ -421,7 +421,7 @@
     {
       "tp_unidade": "85",
       "descricao": "Tipo 85",
-      "quantidade_estabelecimentos": 1295
+      "quantidade_estabelecimentos": 1296
     },
     {
       "tp_unidade": "62",
@@ -431,7 +431,7 @@
     {
       "tp_unidade": "83",
       "descricao": "Tipo 83",
-      "quantidade_estabelecimentos": 1273
+      "quantidade_estabelecimentos": 1274
     },
     {
       "tp_unidade": "80",
@@ -446,12 +446,12 @@
     {
       "tp_unidade": "15",
       "descricao": "Tipo 15",
-      "quantidade_estabelecimentos": 612
+      "quantidade_estabelecimentos": 613
     },
     {
       "tp_unidade": "75",
       "descricao": "Tipo 75",
-      "quantidade_estabelecimentos": 586
+      "quantidade_estabelecimentos": 587
     },
     {
       "tp_unidade": "20",
@@ -471,7 +471,7 @@
     {
       "tp_unidade": "16",
       "descricao": "Tipo 16",
-      "quantidade_estabelecimentos": 143
+      "quantidade_estabelecimentos": 142
     },
     {
       "tp_unidade": "82",
@@ -506,7 +506,7 @@
     {
       "tp_unidade": "missing",
       "descricao": "Não informado",
-      "quantidade_estabelecimentos": 41
+      "quantidade_estabelecimentos": 44
     },
     {
       "tp_unidade": "67",
@@ -518,22 +518,27 @@
     {
       "tp_gestao": "M",
       "descricao": "Municipal",
-      "quantidade_estabelecimentos": 619729
+      "quantidade_estabelecimentos": 619889
     },
     {
       "tp_gestao": "E",
       "descricao": "Estadual",
-      "quantidade_estabelecimentos": 22912
+      "quantidade_estabelecimentos": 22906
     },
     {
       "tp_gestao": "D",
       "descricao": "Dupla",
-      "quantidade_estabelecimentos": 3341
+      "quantidade_estabelecimentos": 3337
     },
     {
       "tp_gestao": "S",
       "descricao": "Sem informação",
       "quantidade_estabelecimentos": 102
+    },
+    {
+      "tp_gestao": "Z",
+      "descricao": "Código Z",
+      "quantidade_estabelecimentos": 30
     }
   ],
   "beds": {
@@ -81282,10 +81287,10 @@
     ]
   },
   "metadata": {
-    "run_id": "20261210T001116Z-e5b00bcf28b6",
-    "generated_at": "2026-12-10T00:11:16Z",
-    "source_last_modified": "Wed, 09 Dec 2026 16:02:50 GMT",
-    "source_sha256": "e5b00bcf28b6912ca899937772d000b9dd9770ba0b78f29419b7659e2a8da109",
+    "run_id": "20261211T024327Z-278d7e6d3bc2",
+    "generated_at": "2026-12-11T02:43:27Z",
+    "source_last_modified": "Thu, 10 Dec 2026 06:53:05 GMT",
+    "source_sha256": "278d7e6d3bc28c4d2e5d6c60938204c2d2c814580d1e603d17b96f9fb6c1ac7e",
     "population_source_sha256": "17389fa5c36be0efa240441fe4011080d9a27b338befb3c8049c4a81da8be946",
     "teams_source_sha256": "e340ead232d7a1f4ec767fbc25f8bd784516e2980e859b2a49538300731fc4c2",
     "services_source_sha256": "a3512596aeb6540afa361b7ae18b4f75ebcc3c9f63477c350726973d95e4ab69",
