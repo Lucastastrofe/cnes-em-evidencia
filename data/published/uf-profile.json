@@ -1,13 +1,13 @@
 {
   "schema_version": "3.0",
-  "run_id": "20261218T155005Z-023b17967f58",
-  "generated_at": "2026-12-18T15:50:05Z",
+  "run_id": "20261219T150249Z-023b17967f58",
+  "generated_at": "2026-12-19T15:02:49Z",
   "population_reference_year": 2026,
   "periods": {
     "beds": "202610",
-    "teams": "202610",
-    "services": "202610",
-    "professionals": "202610"
+    "teams": "202611",
+    "services": "202611",
+    "professionals": "202611"
   },
   "dictionary": [
     {
@@ -163,10 +163,10 @@
       "quantidade_estabelecimentos": 7534,
       "leitos_existentes": 6119,
       "leitos_sus": 4944,
-      "quantidade_equipes": 871,
-      "quantidade_registros_servicos": 10765,
-      "quantidade_profissionais": 41069,
-      "quantidade_profissionais_sus": 33085
+      "quantidade_equipes": 874,
+      "quantidade_registros_servicos": 10802,
+      "quantidade_profissionais": 41120,
+      "quantidade_profissionais_sus": 33205
     },
     {
       "co_uf": "12",
@@ -176,10 +176,10 @@
       "quantidade_estabelecimentos": 2119,
       "leitos_existentes": 1847,
       "leitos_sus": 1635,
-      "quantidade_equipes": 586,
-      "quantidade_registros_servicos": 3857,
-      "quantidade_profissionais": 19555,
-      "quantidade_profissionais_sus": 17147
+      "quantidade_equipes": 588,
+      "quantidade_registros_servicos": 3874,
+      "quantidade_profissionais": 19539,
+      "quantidade_profissionais_sus": 17110
     },
     {
       "co_uf": "13",
@@ -189,10 +189,10 @@
       "quantidade_estabelecimentos": 4646,
       "leitos_existentes": 7682,
       "leitos_sus": 6211,
-      "quantidade_equipes": 2571,
-      "quantidade_registros_servicos": 15269,
-      "quantidade_profissionais": 85169,
-      "quantidade_profissionais_sus": 75813
+      "quantidade_equipes": 2569,
+      "quantidade_registros_servicos": 15279,
+      "quantidade_profissionais": 85093,
+      "quantidade_profissionais_sus": 75730
     },
     {
       "co_uf": "14",
@@ -202,10 +202,10 @@
       "quantidade_estabelecimentos": 1882,
       "leitos_existentes": 1686,
       "leitos_sus": 1548,
-      "quantidade_equipes": 468,
-      "quantidade_registros_servicos": 2625,
-      "quantidade_profissionais": 15559,
-      "quantidade_profissionais_sus": 14328
+      "quantidade_equipes": 476,
+      "quantidade_registros_servicos": 2638,
+      "quantidade_profissionais": 16059,
+      "quantidade_profissionais_sus": 14801
     },
     {
       "co_uf": "15",
@@ -215,10 +215,10 @@
       "quantidade_estabelecimentos": 12942,
       "leitos_existentes": 17559,
       "leitos_sus": 12888,
-      "quantidade_equipes": 4742,
-      "quantidade_registros_servicos": 35469,
-      "quantidade_profissionais": 140722,
-      "quantidade_profissionais_sus": 124533
+      "quantidade_equipes": 4736,
+      "quantidade_registros_servicos": 35633,
+      "quantidade_profissionais": 141379,
+      "quantidade_profissionais_sus": 124966
     },
     {
       "co_uf": "16",
@@ -229,9 +229,9 @@
       "leitos_existentes": 1947,
       "leitos_sus": 1608,
       "quantidade_equipes": 596,
-      "quantidade_registros_servicos": 2749,
-      "quantidade_profissionais": 22450,
-      "quantidade_profissionais_sus": 20982
+      "quantidade_registros_servicos": 2754,
+      "quantidade_profissionais": 22440,
+      "quantidade_profissionais_sus": 20972
     },
     {
       "co_uf": "17",
@@ -241,10 +241,10 @@
       "quantidade_estabelecimentos": 3709,
       "leitos_existentes": 4256,
       "leitos_sus": 3131,
-      "quantidade_equipes": 1410,
-      "quantidade_registros_servicos": 10269,
-      "quantidade_profissionais": 43822,
-      "quantidade_profissionais_sus": 40389
+      "quantidade_equipes": 1409,
+      "quantidade_registros_servicos": 10300,
+      "quantidade_profissionais": 43908,
+      "quantidade_profissionais_sus": 40439
     },
     {
       "co_uf": "21",
@@ -255,9 +255,9 @@
       "leitos_existentes": 16624,
       "leitos_sus": 14341,
       "quantidade_equipes": 5533,
-      "quantidade_registros_servicos": 35409,
-      "quantidade_profissionais": 140443,
-      "quantidade_profissionais_sus": 127628
+      "quantidade_registros_servicos": 35637,
+      "quantidade_profissionais": 140824,
+      "quantidade_profissionais_sus": 127917
     },
     {
       "co_uf": "22",
@@ -268,9 +268,9 @@
       "leitos_existentes": 8091,
       "leitos_sus": 6593,
       "quantidade_equipes": 3164,
-      "quantidade_registros_servicos": 20144,
-      "quantidade_profissionais": 66695,
-      "quantidade_profissionais_sus": 60635
+      "quantidade_registros_servicos": 20182,
+      "quantidade_profissionais": 67335,
+      "quantidade_profissionais_sus": 60996
     },
     {
       "co_uf": "23",
@@ -280,10 +280,10 @@
       "quantidade_estabelecimentos": 19519,
       "leitos_existentes": 22326,
       "leitos_sus": 17668,
-      "quantidade_equipes": 6691,
-      "quantidade_registros_servicos": 49385,
-      "quantidade_profissionais": 179409,
-      "quantidade_profissionais_sus": 154837
+      "quantidade_equipes": 6693,
+      "quantidade_registros_servicos": 49481,
+      "quantidade_profissionais": 180196,
+      "quantidade_profissionais_sus": 155609
     },
     {
       "co_uf": "24",
@@ -293,10 +293,10 @@
       "quantidade_estabelecimentos": 7974,
       "leitos_existentes": 8502,
       "leitos_sus": 6780,
-      "quantidade_equipes": 2804,
-      "quantidade_registros_servicos": 19251,
-      "quantidade_profissionais": 77787,
-      "quantidade_profissionais_sus": 67176
+      "quantidade_equipes": 2803,
+      "quantidade_registros_servicos": 19350,
+      "quantidade_profissionais": 77988,
+      "quantidade_profissionais_sus": 67308
     },
     {
       "co_uf": "25",
@@ -307,9 +307,9 @@
       "leitos_existentes": 10984,
       "leitos_sus": 8300,
       "quantidade_equipes": 3788,
-      "quantidade_registros_servicos": 27122,
-      "quantidade_profissionais": 92684,
-      "quantidade_profissionais_sus": 83973
+      "quantidade_registros_servicos": 27388,
+      "quantidade_profissionais": 92856,
+      "quantidade_profissionais_sus": 84070
     },
     {
       "co_uf": "26",
@@ -319,10 +319,10 @@
       "quantidade_estabelecimentos": 18498,
       "leitos_existentes": 25523,
       "leitos_sus": 17624,
-      "quantidade_equipes": 6308,
-      "quantidade_registros_servicos": 41758,
-      "quantidade_profissionais": 194369,
-      "quantidade_profissionais_sus": 164750
+      "quantidade_equipes": 6305,
+      "quantidade_registros_servicos": 41927,
+      "quantidade_profissionais": 194799,
+      "quantidade_profissionais_sus": 164973
     },
     {
       "co_uf": "27",
@@ -332,10 +332,10 @@
       "quantidade_estabelecimentos": 5638,
       "leitos_existentes": 7801,
       "leitos_sus": 6201,
-      "quantidade_equipes": 2346,
-      "quantidade_registros_servicos": 15599,
-      "quantidade_profissionais": 69537,
-      "quantidade_profissionais_sus": 62438
+      "quantidade_equipes": 2353,
+      "quantidade_registros_servicos": 15710,
+      "quantidade_profissionais": 69759,
+      "quantidade_profissionais_sus": 62637
     },
     {
       "co_uf": "28",
@@ -345,10 +345,10 @@
       "quantidade_estabelecimentos": 6190,
       "leitos_existentes": 4372,
       "leitos_sus": 3212,
-      "quantidade_equipes": 1592,
-      "quantidade_registros_servicos": 10600,
-      "quantidade_profissionais": 55071,
-      "quantidade_profissionais_sus": 45720
+      "quantidade_equipes": 1591,
+      "quantidade_registros_servicos": 10645,
+      "quantidade_profissionais": 55284,
+      "quantidade_profissionais_sus": 45847
     },
     {
       "co_uf": "29",
@@ -358,10 +358,10 @@
       "quantidade_estabelecimentos": 30446,
       "leitos_existentes": 34572,
       "leitos_sus": 27124,
-      "quantidade_equipes": 10054,
-      "quantidade_registros_servicos": 90345,
-      "quantidade_profissionais": 294919,
-      "quantidade_profissionais_sus": 254580
+      "quantidade_equipes": 10051,
+      "quantidade_registros_servicos": 90720,
+      "quantidade_profissionais": 295662,
+      "quantidade_profissionais_sus": 255050
     },
     {
       "co_uf": "31",
@@ -371,10 +371,10 @@
       "quantidade_estabelecimentos": 80024,
       "leitos_existentes": 50269,
       "leitos_sus": 33182,
-      "quantidade_equipes": 14104,
-      "quantidade_registros_servicos": 134739,
-      "quantidade_profissionais": 547871,
-      "quantidade_profissionais_sus": 415954
+      "quantidade_equipes": 14108,
+      "quantidade_registros_servicos": 135514,
+      "quantidade_profissionais": 549864,
+      "quantidade_profissionais_sus": 416724
     },
     {
       "co_uf": "32",
@@ -384,10 +384,10 @@
       "quantidade_estabelecimentos": 13455,
       "leitos_existentes": 10163,
       "leitos_sus": 6711,
-      "quantidade_equipes": 2553,
-      "quantidade_registros_servicos": 23201,
-      "quantidade_profissionais": 105586,
-      "quantidade_profissionais_sus": 78373
+      "quantidade_equipes": 2551,
+      "quantidade_registros_servicos": 23282,
+      "quantidade_profissionais": 106369,
+      "quantidade_profissionais_sus": 79004
     },
     {
       "co_uf": "33",
@@ -397,10 +397,10 @@
       "quantidade_estabelecimentos": 59255,
       "leitos_existentes": 44028,
       "leitos_sus": 24341,
-      "quantidade_equipes": 7162,
-      "quantidade_registros_servicos": 67306,
-      "quantidade_profissionais": 415812,
-      "quantidade_profissionais_sus": 299304
+      "quantidade_equipes": 7165,
+      "quantidade_registros_servicos": 67471,
+      "quantidade_profissionais": 416048,
+      "quantidade_profissionais_sus": 299569
     },
     {
       "co_uf": "35",
@@ -410,10 +410,10 @@
       "quantidade_estabelecimentos": 156091,
       "leitos_existentes": 110528,
       "leitos_sus": 62507,
-      "quantidade_equipes": 19104,
-      "quantidade_registros_servicos": 175220,
-      "quantidade_profissionais": 1049918,
-      "quantidade_profissionais_sus": 726667
+      "quantidade_equipes": 19113,
+      "quantidade_registros_servicos": 175937,
+      "quantidade_profissionais": 1053578,
+      "quantidade_profissionais_sus": 727150
     },
     {
       "co_uf": "41",
@@ -423,10 +423,10 @@
       "quantidade_estabelecimentos": 44502,
       "leitos_existentes": 31023,
       "leitos_sus": 21876,
-      "quantidade_equipes": 6879,
-      "quantidade_registros_servicos": 57931,
-      "quantidade_profissionais": 255500,
-      "quantidade_profissionais_sus": 197513
+      "quantidade_equipes": 6892,
+      "quantidade_registros_servicos": 58133,
+      "quantidade_profissionais": 256437,
+      "quantidade_profissionais_sus": 198197
     },
     {
       "co_uf": "42",
@@ -436,10 +436,10 @@
       "quantidade_estabelecimentos": 36880,
       "leitos_existentes": 18622,
       "leitos_sus": 13408,
-      "quantidade_equipes": 5442,
-      "quantidade_registros_servicos": 55589,
-      "quantidade_profissionais": 188950,
-      "quantidade_profissionais_sus": 139184
+      "quantidade_equipes": 5441,
+      "quantidade_registros_servicos": 56028,
+      "quantidade_profissionais": 189167,
+      "quantidade_profissionais_sus": 139408
     },
     {
       "co_uf": "43",
@@ -449,10 +449,10 @@
       "quantidade_estabelecimentos": 51681,
       "leitos_existentes": 33235,
       "leitos_sus": 22835,
-      "quantidade_equipes": 6507,
-      "quantidade_registros_servicos": 60788,
-      "quantidade_profissionais": 271386,
-      "quantidade_profissionais_sus": 207902
+      "quantidade_equipes": 6503,
+      "quantidade_registros_servicos": 60996,
+      "quantidade_profissionais": 272368,
+      "quantidade_profissionais_sus": 208520
     },
     {
       "co_uf": "50",
@@ -462,10 +462,10 @@
       "quantidade_estabelecimentos": 9746,
       "leitos_existentes": 6681,
       "leitos_sus": 4622,
-      "quantidade_equipes": 1811,
-      "quantidade_registros_servicos": 15796,
-      "quantidade_profissionais": 68765,
-      "quantidade_profissionais_sus": 56731
+      "quantidade_equipes": 1812,
+      "quantidade_registros_servicos": 15412,
+      "quantidade_profissionais": 68930,
+      "quantidade_profissionais_sus": 56854
     },
     {
       "co_uf": "51",
@@ -475,10 +475,10 @@
       "quantidade_estabelecimentos": 14238,
       "leitos_existentes": 9492,
       "leitos_sus": 6999,
-      "quantidade_equipes": 2244,
-      "quantidade_registros_servicos": 26929,
-      "quantidade_profissionais": 85689,
-      "quantidade_profissionais_sus": 67742
+      "quantidade_equipes": 2240,
+      "quantidade_registros_servicos": 27065,
+      "quantidade_profissionais": 86260,
+      "quantidade_profissionais_sus": 68444
     },
     {
       "co_uf": "52",
@@ -488,10 +488,10 @@
       "quantidade_estabelecimentos": 18959,
       "leitos_existentes": 19716,
       "leitos_sus": 13016,
-      "quantidade_equipes": 4155,
-      "quantidade_registros_servicos": 40763,
-      "quantidade_profissionais": 149155,
-      "quantidade_profissionais_sus": 121464
+      "quantidade_equipes": 4153,
+      "quantidade_registros_servicos": 40982,
+      "quantidade_profissionais": 149498,
+      "quantidade_profissionais_sus": 121530
     },
     {
       "co_uf": "53",
@@ -502,9 +502,9 @@
       "leitos_existentes": 10559,
       "leitos_sus": 5665,
       "quantidade_equipes": 1147,
-      "quantidade_registros_servicos": 15492,
-      "quantidade_profissionais": 99858,
-      "quantidade_profissionais_sus": 53913
+      "quantidade_registros_servicos": 16234,
+      "quantidade_profissionais": 100296,
+      "quantidade_profissionais_sus": 54441
     }
   ],
   "_colunas_legadas": {
