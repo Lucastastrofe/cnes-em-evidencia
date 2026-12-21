@@ -1,13 +1,13 @@
 {
   "status": "concluído",
-  "run_id": "20261220T151751Z-023b17967f58",
-  "generated_at": "2026-12-20T15:17:51Z",
+  "run_id": "20261221T190956Z-023b17967f58",
+  "generated_at": "2026-12-21T19:09:56Z",
   "process": "cnes-audit",
-  "code_version": "ce6f89be5c50163e66775a90d8f5b31d4824e6ee",
+  "code_version": "e56c391c60a5562b015b4b73a572daa7f3e77291",
   "source": {
     "catalog_url": "https://dadosabertos.saude.gov.br/dataset/cnes-cadastro-nacional-de-estabelecimentos-de-saude",
     "resource_url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos_csv.zip",
-    "obtained_at": "2026-12-20T15:17:51Z",
+    "obtained_at": "2026-12-21T19:09:56Z",
     "last_modified": "Fri, 18 Dec 2026 06:20:36 GMT",
     "etag": "0e3cd87eaa544ad58478dadcbf633d24-7",
     "sha256": "023b17967f58d79aac520342929b1108624878403d36512533079e6055c7b103",
@@ -18,7 +18,7 @@
   "population_source": {
     "catalog_url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/9103-estimativas-de-populacao.html",
     "resource_url": "https://apisidra.ibge.gov.br/values/t/6579/n3/all/v/9324/p/last%201?formato=json",
-    "obtained_at": "2026-12-20T15:17:51Z",
+    "obtained_at": "2026-12-21T19:09:56Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "17389fa5c36be0efa240441fe4011080d9a27b338befb3c8049c4a81da8be946",
@@ -29,10 +29,10 @@
   "beds_source": {
     "catalog_url": "https://dadosabertos.saude.gov.br/dataset/hospitais-e-leitos",
     "resource_url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/Leitos_SUS/Leitos_csv_2026.zip",
-    "obtained_at": "2026-12-20T15:17:51Z",
-    "last_modified": "Sun, 20 Dec 2026 14:32:18 GMT",
-    "etag": "b485b713cb8b25e684f8ab85a7d044ca",
-    "sha256": "79f95cd692eabb97a41bbdf8cc9129953db3d957eba3e9e4208b315c7a4100e9",
+    "obtained_at": "2026-12-21T19:09:56Z",
+    "last_modified": "Mon, 21 Dec 2026 02:32:06 GMT",
+    "etag": "eb5c9670a76440085f39db7c72da477a",
+    "sha256": "f9b68dd9adf0287a725fadb0401cc12950a5665dac2abe682581f2355fa8925d",
     "archive_bytes": 6014715,
     "competence": "202611",
     "first_competence": "202601",
@@ -44,7 +44,7 @@
   "teams_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-equipes-de-saude/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/equipebr.def",
-    "obtained_at": "2026-12-20T15:17:51Z",
+    "obtained_at": "2026-12-21T19:09:56Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "3b781089aecdce33466335d6a1c6274fdf87f3171edeee794269b95f14fc059e",
@@ -57,7 +57,7 @@
   "services_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-estabelecimentos/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/servc2br.def",
-    "obtained_at": "2026-12-20T15:17:51Z",
+    "obtained_at": "2026-12-21T19:09:56Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "1472a4238f369c267b4a65edc64ca117592b996a63aa9c09662965130106c670",
@@ -70,7 +70,7 @@
   "professionals_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-recursos-humanos-a-partir-de-agosto-de-2007-ocupacoes-classificadas-pela-cbo-2002/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/prid02br.def",
-    "obtained_at": "2026-12-20T15:17:51Z",
+    "obtained_at": "2026-12-21T19:09:56Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "1717ba046296713a12a3c4b628c83cea130f30089244e95a62b524a19b824ea7",
