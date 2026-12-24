@@ -1,24 +1,24 @@
 {
   "status": "concluído",
-  "run_id": "20261223T164303Z-4b7a506807bf",
-  "generated_at": "2026-12-23T16:43:03Z",
+  "run_id": "20261224T163616Z-7ca7455c2b48",
+  "generated_at": "2026-12-24T16:36:16Z",
   "process": "cnes-audit",
-  "code_version": "423e73b992a75e4d347e00f5b9a8418f6add2ad5",
+  "code_version": "52aa228ea473d5e7fc3763196492a3d2245a8315",
   "source": {
     "catalog_url": "https://dadosabertos.saude.gov.br/dataset/cnes-cadastro-nacional-de-estabelecimentos-de-saude",
     "resource_url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos_csv.zip",
-    "obtained_at": "2026-12-23T16:43:03Z",
-    "last_modified": "Wed, 23 Dec 2026 06:00:55 GMT",
-    "etag": "10c8ade516d3f8a8f0a3bfd6307455a0-7",
-    "sha256": "4b7a506807bfd6dd2da0b76b4906302ac348c3932908c5671cf43ab66854062e",
-    "archive_bytes": 57351124,
+    "obtained_at": "2026-12-24T16:36:16Z",
+    "last_modified": "Thu, 24 Dec 2026 06:11:49 GMT",
+    "etag": "f822a69fa32fb85d16244a3b3729b7b8-7",
+    "sha256": "7ca7455c2b487cb54335fd80308f34e77f2be4e8b1c0ec19bc0af12ae787ca79",
+    "archive_bytes": 57364076,
     "entry_name": "cnes_estabelecimentos.csv",
-    "entry_bytes": 234627905
+    "entry_bytes": 234675277
   },
   "population_source": {
     "catalog_url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/9103-estimativas-de-populacao.html",
     "resource_url": "https://apisidra.ibge.gov.br/values/t/6579/n3/all/v/9324/p/last%201?formato=json",
-    "obtained_at": "2026-12-23T16:43:03Z",
+    "obtained_at": "2026-12-24T16:36:16Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "17389fa5c36be0efa240441fe4011080d9a27b338befb3c8049c4a81da8be946",
@@ -29,7 +29,7 @@
   "beds_source": {
     "catalog_url": "https://dadosabertos.saude.gov.br/dataset/hospitais-e-leitos",
     "resource_url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/Leitos_SUS/Leitos_csv_2026.zip",
-    "obtained_at": "2026-12-23T16:43:03Z",
+    "obtained_at": "2026-12-24T16:36:16Z",
     "last_modified": "Mon, 21 Dec 2026 02:32:06 GMT",
     "etag": "eb5c9670a76440085f39db7c72da477a",
     "sha256": "f9b68dd9adf0287a725fadb0401cc12950a5665dac2abe682581f2355fa8925d",
@@ -44,7 +44,7 @@
   "teams_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-equipes-de-saude/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/equipebr.def",
-    "obtained_at": "2026-12-23T16:43:03Z",
+    "obtained_at": "2026-12-24T16:36:16Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "3b781089aecdce33466335d6a1c6274fdf87f3171edeee794269b95f14fc059e",
@@ -57,7 +57,7 @@
   "services_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-estabelecimentos/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/servc2br.def",
-    "obtained_at": "2026-12-23T16:43:03Z",
+    "obtained_at": "2026-12-24T16:36:16Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "1472a4238f369c267b4a65edc64ca117592b996a63aa9c09662965130106c670",
@@ -70,7 +70,7 @@
   "professionals_source": {
     "catalog_url": "https://datasus.saude.gov.br/cnes-recursos-humanos-a-partir-de-agosto-de-2007-ocupacoes-classificadas-pela-cbo-2002/",
     "resource_url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?cnes/cnv/prid02br.def",
-    "obtained_at": "2026-12-23T16:43:03Z",
+    "obtained_at": "2026-12-24T16:36:16Z",
     "last_modified": "não informado",
     "etag": "não informado",
     "sha256": "1717ba046296713a12a3c4b628c83cea130f30089244e95a62b524a19b824ea7",
@@ -87,8 +87,8 @@
     "raw_data_published": false
   },
   "reconciliation": {
-    "rows_read": 647502,
-    "rows_aggregated": 647502,
+    "rows_read": 647635,
+    "rows_aggregated": 647635,
     "difference": 0,
     "beds_national": 524794,
     "beds_by_state": 524794,
@@ -114,7 +114,7 @@
       "dimension": "completude",
       "severity": "alerta",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     },
@@ -124,7 +124,7 @@
       "dimension": "unicidade",
       "severity": "alerta",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     },
@@ -134,7 +134,7 @@
       "dimension": "validade",
       "severity": "alerta",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     },
@@ -144,7 +144,7 @@
       "dimension": "validade",
       "severity": "alerta",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     },
@@ -154,9 +154,9 @@
       "dimension": "completude",
       "severity": "observação",
       "status": "observação",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 59078,
-      "failure_rate": 0.09124
+      "failure_rate": 0.091221
     },
     {
       "id": "coordinates_out_of_range",
@@ -164,7 +164,7 @@
       "dimension": "validade",
       "severity": "alerta",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     },
@@ -174,9 +174,9 @@
       "dimension": "completude",
       "severity": "alerta",
       "status": "alerta",
-      "evaluated": 647502,
-      "failures": 83,
-      "failure_rate": 0.000128
+      "evaluated": 647635,
+      "failures": 84,
+      "failure_rate": 0.00013
     },
     {
       "id": "management_missing",
@@ -184,7 +184,7 @@
       "dimension": "completude",
       "severity": "observação",
       "status": "aprovado",
-      "evaluated": 647502,
+      "evaluated": 647635,
       "failures": 0,
       "failure_rate": 0.0
     }
